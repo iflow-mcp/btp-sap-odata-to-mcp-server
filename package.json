@@ -1,9 +1,12 @@
 {
-  "name": "btp-sap-odata-to-mcp-server",
+  "name": "@iflow-mcp/btp-sap-odata-to-mcp-server",
   "version": "1.0.0",
   "description": "Node.js MCP server for SAP OData services integration",
   "license": "MIT",
   "main": "dist/index.js",
+  "bin": {
+    "btp-sap-odata-to-mcp-server": "dist/mcp-server.js"
+  },
   "type": "module",
   "engines": {
     "node": ">=18.0.0",

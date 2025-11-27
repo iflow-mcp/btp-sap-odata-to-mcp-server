@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { HierarchicalSAPToolRegistry } from './tools/hierarchical-tool-registry.js';
 import { SAPToolRegistry } from './tools/sap-tool-registry.js';
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
@@ -119,4 +120,9 @@ export async function runStdioServer(discoveredServices: ODataService[]): Promis
         logger.error('Failed to start SAP MCP Server:', error);
         process.exit(1);
     }
+}
+
+// Main execution
+if (import.meta.url === `file://${process.argv[1]}`) {
+    runStdioServer([]);
 }
